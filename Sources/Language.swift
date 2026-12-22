@@ -2,14 +2,11 @@ import Foundation
 
 enum AppLanguage: String {
   case en, tr
-  static var current: AppLanguage = {
-    if let saved = UserDefaults.standard.string(forKey: "language"),
-      let choice = AppLanguage(rawValue: saved)
-    {
-      return choice
-    }
-    return Locale.preferredLanguages.first?.hasPrefix("tr") == true ? .tr : .en
-  }()
+  static var current = initialLanguage(UserDefaults.standard.string(forKey: "language"))
+
+  static func initialLanguage(_ saved: String?) -> AppLanguage {
+    saved.flatMap(AppLanguage.init(rawValue:)) ?? .en
+  }
 }
 
 func L(_ english: String, _ turkish: String) -> String {

@@ -12,6 +12,8 @@ Pick a subject, type the minutes and get back to work. A little desert mouse hol
 
 The packaged app runs on Apple Silicon with macOS 14 or later. Unzip the macOS archive and open `JerboaFocus.app`. This build is ad hoc signed and has no Apple notarization. If macOS blocks the download, you can build from the source below.
 
+Jerboa Focus starts in English on every Mac. Choose **Settings → Jerboa → Türkçe** to switch to Turkish. The app remembers your choice.
+
 1. Click the large time display, enter 1–180 minutes and press **Return** or **Start focus**. Click the break length to enter 1–60 minutes.
 2. Drag Jerboa to a convenient spot. Roaming is off by default. The timer also appears in the menu bar.
 3. Click Jerboa to pause, resume or end a session. Click the menu bar timer to reopen the panel. Completed time counts even when you finish early.

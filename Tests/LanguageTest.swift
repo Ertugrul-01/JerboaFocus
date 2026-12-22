@@ -2,7 +2,11 @@ import Foundation
 
 @main struct LanguageTest {
   static func main() throws {
-    AppLanguage.current = .en
+    assert(AppLanguage.initialLanguage(nil) == .en)
+    assert(AppLanguage.initialLanguage("unknown") == .en)
+    assert(AppLanguage.initialLanguage("en") == .en)
+    assert(AppLanguage.initialLanguage("tr") == .tr)
+    AppLanguage.current = AppLanguage.initialLanguage(nil)
     var s = Focus()
     assert(s.courses == ["General"] && s.days.isEmpty)
     assert(treatCount(1) == "1 treat" && treatCount(0) == "0 treats")
@@ -18,6 +22,6 @@ import Foundation
     assert(subjectTitle(t.course) == "Genel" && subjectTitle("Türkçe") == "Türkçe")
     assert(treatCount(4) == "4 yem" && PetAction.kiss.title == "Öpücük")
     assert(length(3900) == "1 sa 5 dk" && MinutesField.goal.name == "Günlük hedef")
-    print("PASS live language changes, plural forms, subject history, rewards")
+    print("PASS English default, saved language, live language changes, plural forms, subject history, rewards")
   }
 }

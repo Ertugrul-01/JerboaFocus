@@ -10,6 +10,8 @@ Jerboa, Mac’inde çalışırken kalan süreyi parşömeninde gösteren küçü
 
 Hazır uygulama Apple Silicon işlemcili, macOS 14 ve üzeri Mac’lerde çalışır. Arşivi açıp `JerboaFocus.app` dosyasını çalıştır. Uygulama yerel imzalıdır ve Apple noter onayı yoktur. macOS indirdiğin dosyayı açmazsa aşağıdaki komutlarla kaynaktan derleyebilirsin.
 
+Jerboa Focus ilk açılışta İngilizce başlar. Türkçeye geçmek için **Settings → Jerboa → Türkçe** seç. Uygulama sonraki açılışlarda seçimini hatırlar.
+
 1. Büyük süreye tıkla, 1–180 arasında dakika gir ve **Enter** ya da **Odaklan** düğmesine bas. Mola süresine tıklayıp 1–60 dakika yazabilirsin.
 2. Jerboa’yı istediğin yere sürükle. Otomatik gezinme başlangıçta kapalıdır. Sayacı menü çubuğunda da görebilirsin.
 3. Jerboa’ya tıklayarak duraklat, devam et veya turu bitir. Erken bitirsen de çalıştığın süre kaydolur. Paneli açmak için menü çubuğundaki süreye tıkla.
@@ -50,8 +52,6 @@ bash test.sh
 bash build.sh
 open build/JerboaFocus.app
 ```
-
-Dil seçimi **Ayarlar → Jerboa** bölümündedir. Uygulama İngilizce açılırsa **Settings → Jerboa → Türkçe** seç.
 
 ## Lisans
 
