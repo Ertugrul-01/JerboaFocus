@@ -3,19 +3,23 @@
 </p>
 
 <h1 align="center">Jerboa Focus</h1>
-<p align="center">A quiet study companion for macOS<br>SwiftUI · AppKit · English and Turkish · MIT</p>
+<p align="center">A Pomodoro timer for macOS with a tiny study buddy<br>SwiftUI · AppKit · English and Turkish · MIT</p>
 <p align="center"><a href="README.tr.md">Türkçe kılavuz</a></p>
 
-Pick a subject, type the minutes and get back to work. A little desert mouse holds the countdown on a scroll above your windows. Close the control panel and Jerboa stays with you. When the break begins, your companion takes a nap.
+I wanted a little desert mouse to wander around my screen while I studied. Then I kept watching it walk. That's why Jerboa stays where you put it by default.
 
-## Getting started
+Start a session and Jerboa holds up a scroll with the time left. You can close the control panel and still see the countdown over your notes. When it's time for a break, Jerboa takes a nap.
 
-The packaged app runs on Apple Silicon with macOS 14 or later. Unzip the macOS archive and open `JerboaFocus.app`. This build is ad hoc signed and has no Apple notarization. If macOS blocks the download, you can build from the source below.
+## Installation
 
-Jerboa Focus starts in English on every Mac. Choose **Settings → Jerboa → Türkçe** to switch to Turkish. The app remembers your choice.
+On an Apple Silicon Mac running macOS 14 or later, unzip `JerboaFocus-macOS-arm64.zip` and open `JerboaFocus.app`. This build is ad hoc signed and hasn't been notarized by Apple. If macOS blocks it or you have the source archive, [build from source](#build-and-test).
+
+Jerboa Focus opens in English the first time you run it. To switch to Turkish, choose **Settings → Jerboa → Türkçe**. The app remembers your choice.
+
+## Your first session
 
 1. Click the large time display, enter 1–180 minutes and press **Return** or **Start focus**. Click the break length to enter 1–60 minutes.
-2. Drag Jerboa to a convenient spot. Roaming is off by default. The timer also appears in the menu bar.
+2. Drag Jerboa to a corner of your screen. You can also check the time in the menu bar.
 3. Click Jerboa to pause, resume or end a session. Click the menu bar timer to reopen the panel. Completed time counts even when you finish early.
 4. Open **Stats** for the last seven days and the breakdown by subject. **Settings** lets you add subjects and change the language, goal, sounds and reactions.
 
@@ -29,7 +33,9 @@ Jerboa Focus starts in English on every Mac. Choose **Settings → Jerboa → T�
 
 ## Friendship
 
-Every focused minute earns a treat. The heart button shows progress and reactions you can play between sessions. Breaks and pauses earn no treats. Missing a day resets the daily streak, but your friendship level stays with you.
+Every minute you focus earns Jerboa a treat. Pauses and breaks don't count. Click the heart to see how close you are to the next level and try the reactions you've unlocked between sessions.
+
+If you miss a day, your streak resets. You keep your friendship level.
 
 | Total focus | Level | New reactions |
 | --- | --- | --- |

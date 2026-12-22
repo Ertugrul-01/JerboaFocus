@@ -1,18 +1,22 @@
 <p align="center"><img src="./Jerboa.gif" width="170" alt="Jerboa el sallıyor, parşömende süreyi gösteriyor ve kalplerle gülümsüyor"></p>
 
-# Jerboa Focus
+<h1 align="center">Jerboa Focus</h1>
+<p align="center">Mac’inde sana eşlik eden bir çöl faresi ve Pomodoro sayacı<br>SwiftUI · AppKit · İngilizce ve Türkçe · MIT</p>
+<p align="center"><a href="README.md">English guide</a></p>
 
-[English guide](README.md)
+Başta ben ders çalışırken küçük bir çöl faresi ekranımda gezsin istedim. Sonra fark ettim ki gözüm sürekli ona kayıyor. O yüzden Jerboa artık sen nereye bırakırsan orada duruyor. İstersen boşta gezinmesini açabilirsin.
 
-Jerboa, Mac’inde çalışırken kalan süreyi parşömeninde gösteren küçük bir çöl faresi. Kontrol panelini kapatsan da yanında kalır. Molada uyuklar, çalıştıkça yeni tepkiler öğrenir.
+Çalışmaya başlayınca Jerboa eline bir parşömen alıyor. Paneli kapatsan bile kalan süreyi notlarının hemen yanında görebiliyorsun. Molada da Jerboa biraz kestiriyor.
 
-## Kullanım
+## Kurulum
 
-Hazır uygulama Apple Silicon işlemcili, macOS 14 ve üzeri Mac’lerde çalışır. Arşivi açıp `JerboaFocus.app` dosyasını çalıştır. Uygulama yerel imzalıdır ve Apple noter onayı yoktur. macOS indirdiğin dosyayı açmazsa aşağıdaki komutlarla kaynaktan derleyebilirsin.
+Apple Silicon işlemcili Mac’inde macOS 14 veya daha yeni bir sürüm yüklüyse `JerboaFocus-macOS-arm64.zip` arşivini açıp `JerboaFocus.app` dosyasını çalıştır. Uygulama yerel olarak imzalandı ve Apple’ın noter onayından geçmedi. macOS uygulamayı engellerse veya kaynak kodunu indirdiysen [kendin derleyebilirsin](#derleme-ve-test).
 
-Jerboa Focus ilk açılışta İngilizce başlar. Türkçeye geçmek için **Settings → Jerboa → Türkçe** seç. Uygulama sonraki açılışlarda seçimini hatırlar.
+Jerboa Focus ilk açılışta İngilizce. Türkçeye geçmek için **Settings → Jerboa → Türkçe** yolunu izle. Uygulama seçimini hatırlar.
 
-1. Büyük süreye tıkla, 1–180 arasında dakika gir ve **Enter** ya da **Odaklan** düğmesine bas. Mola süresine tıklayıp 1–60 dakika yazabilirsin.
+## İlk çalışma turu
+
+1. Sayaca tıkla, kaç dakika çalışacağını yaz ve **Enter** tuşuna ya da **Odaklan** düğmesine bas. Çalışma süresi 1–180 dakika olabilir. Mola süresine tıklayıp 1–60 dakika yazabilirsin.
 2. Jerboa’yı istediğin yere sürükle. Otomatik gezinme başlangıçta kapalıdır. Sayacı menü çubuğunda da görebilirsin.
 3. Jerboa’ya tıklayarak duraklat, devam et veya turu bitir. Erken bitirsen de çalıştığın süre kaydolur. Paneli açmak için menü çubuğundaki süreye tıkla.
 4. **İstatistik** ekranından son yedi günü ve ders dağılımını incele. **Ayarlar** bölümünden ders ekle, dili değiştir, günlük hedefi, sesi ve tepkileri ayarla.
