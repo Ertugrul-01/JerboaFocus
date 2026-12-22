@@ -2,7 +2,11 @@
 
 <h1 align="center">Jerboa Focus</h1>
 <p align="center">Mac’inde sana eşlik eden bir çöl faresi ve Pomodoro sayacı<br>SwiftUI · AppKit · İngilizce ve Türkçe · MIT</p>
-<p align="center"><a href="README.md">English guide</a></p>
+<p align="center">
+  <strong><a href="https://github.com/Ertugrul-01/JerboaFocus/raw/refs/heads/main/JerboaFocus-macOS-arm64.zip">Mac için Jerboa Focus’u indir (.zip)</a></strong><br>
+  Sürüm 1.0.0 · Apple Silicon · macOS 14 ve üzeri · 7,4 MB<br>
+  <a href="README.md">English guide</a>
+</p>
 
 Başta ben ders çalışırken küçük bir çöl faresi ekranımda gezsin istedim. Sonra fark ettim ki gözüm sürekli ona kayıyor. O yüzden Jerboa artık sen nereye bırakırsan orada duruyor. İstersen boşta gezinmesini açabilirsin.
 
@@ -10,7 +14,10 @@ Başta ben ders çalışırken küçük bir çöl faresi ekranımda gezsin isted
 
 ## Kurulum
 
-Apple Silicon işlemcili Mac’inde macOS 14 veya daha yeni bir sürüm yüklüyse `JerboaFocus-macOS-arm64.zip` arşivini açıp `JerboaFocus.app` dosyasını çalıştır. Uygulama yerel olarak imzalandı ve Apple’ın noter onayından geçmedi. macOS uygulamayı engellerse veya kaynak kodunu indirdiysen [kendin derleyebilirsin](#derleme-ve-test).
+1. [Mac uygulamasını indir](https://github.com/Ertugrul-01/JerboaFocus/raw/refs/heads/main/JerboaFocus-macOS-arm64.zip) ve `JerboaFocus-macOS-arm64.zip` dosyasına çift tıklayarak arşivi aç.
+2. `JerboaFocus.app` dosyasını **Uygulamalar** klasörüne sürükle ve oradan aç.
+
+Uygulama yerel olarak imzalandı ve Apple’ın noter onayından geçmedi. macOS uygulamayı engellerse [kaynak kodundan derleyebilirsin](#derleme-ve-test). Bu paket macOS 14 veya üzeri yüklü Apple Silicon işlemcili Mac’lerde çalışır. Henüz Windows veya Intel Mac sürümü yok.
 
 Jerboa Focus ilk açılışta İngilizce. Türkçeye geçmek için **Settings → Jerboa → Türkçe** yolunu izle. Uygulama seçimini hatırlar.
 
